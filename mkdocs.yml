@@ -1,0 +1,8 @@
+site_name: Search Strategy Checker
+site_url: https://mingstoneqian.github.io/search-strategy-checker/
+repo_url: https://github.com/mingstoneqian/search-strategy-checker
+theme: {name: material}
+nav:
+  - Home: index.md
+  - Quick start: quickstart.md
+  - Checks: checks.md
