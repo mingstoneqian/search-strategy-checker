@@ -3,6 +3,7 @@
 [![CI](https://github.com/mingstoneqian/search-strategy-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/mingstoneqian/search-strategy-checker/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/search-strategy-checker.svg)](https://pypi.org/project/search-strategy-checker/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169205.svg)](https://doi.org/10.5281/zenodo.25169205)
 
 A small, dependency-free Python CLI that audits systematic review **search
 strategies** before you run or submit them. It checks the same strategy
